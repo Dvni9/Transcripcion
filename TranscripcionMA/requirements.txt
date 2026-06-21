@@ -1,0 +1,5 @@
+PyQt5
+python-docx
+google-cloud-aiplatform
+google-cloud-storage
+ 
